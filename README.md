@@ -38,22 +38,22 @@ Total: **31,822** lines of code across **113** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,857 · **Forks**: 128 · **Open issues**: 432 · **Contributors**: 49
+- **Stars**: 2,858 · **Forks**: 129 · **Open issues**: 432 · **Contributors**: 49
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 362 · **Open PRs**: 48 · **Closed issues**: 343 · **Open issues**: 89 · **Commits**: 2212
+- **Releases**: 23 · **Merged PRs**: 362 · **Open PRs**: 49 · **Closed issues**: 343 · **Open issues**: 89 · **Commits**: 2212
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 6 | 0 | 2 | 4 |
-| 90d | 2026-09-03 | 0 | 0 | 29 | 0 | 2 | 4 |
-| last180d | 2026-06-05 | 1 | 6 | 31 | 6 | 3 | 14 |
-| 360d | 2025-12-07 | 8 | 55 | 38 | 24 | 12 | 176 |
-| last720d | 2024-12-12 | 10 | 98 | 43 | 57 | 21 | 330 |
+| 30d | 2026-11-04 | 0 | 0 | 6 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 0 | 0 | 7 | 0 | 2 | 4 |
+| 90d | 2026-09-05 | 0 | 0 | 30 | 0 | 2 | 4 |
+| last180d | 2026-06-07 | 1 | 6 | 32 | 6 | 3 | 14 |
+| 360d | 2025-12-09 | 8 | 55 | 39 | 24 | 12 | 176 |
+| last720d | 2024-12-14 | 10 | 98 | 44 | 57 | 21 | 329 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for numbat lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:34:02Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:28:10Z._
