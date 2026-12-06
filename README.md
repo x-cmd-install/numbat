@@ -38,7 +38,7 @@ Total: **31,822** lines of code across **113** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,860 · **Forks**: 129 · **Open issues**: 432 · **Contributors**: 49
+- **Stars**: 2,862 · **Forks**: 129 · **Open issues**: 432 · **Contributors**: 49
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **31,822** lines of code across **113** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 6 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 7 | 0 | 2 | 4 |
-| 90d | 2026-09-06 | 0 | 0 | 30 | 0 | 2 | 4 |
-| last180d | 2026-06-08 | 1 | 6 | 32 | 6 | 3 | 14 |
-| 360d | 2025-12-10 | 8 | 55 | 39 | 24 | 12 | 176 |
-| last720d | 2024-12-15 | 10 | 98 | 44 | 56 | 21 | 329 |
+| 30d | 2026-11-06 | 0 | 0 | 6 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 7 | 0 | 1 | 4 |
+| 90d | 2026-09-07 | 0 | 0 | 30 | 0 | 2 | 4 |
+| last180d | 2026-06-09 | 1 | 6 | 32 | 6 | 3 | 14 |
+| 360d | 2025-12-11 | 8 | 55 | 39 | 24 | 12 | 176 |
+| last720d | 2024-12-16 | 10 | 98 | 44 | 55 | 21 | 329 |
 
 ## Release assets
 
@@ -81,23 +81,6 @@ Total: **31,822** lines of code across **113** files in the top 5 languages.
 | [numbat_1.24.0_armhf.deb](https://github.com/sharkdp/numbat/releases/download/v1.24.0/numbat_1.24.0_armhf.deb) | 2.2 MiB | `runtime/deb/armhf` |
 | [numbat_1.24.0_i686.deb](https://github.com/sharkdp/numbat/releases/download/v1.24.0/numbat_1.24.0_i686.deb) | 2.3 MiB | `other` |
 
-## Distribution status
-
-Reported by **71** distros on [repology.org](https://repology.org/project/numbat). **39** are ✅ on the latest upstream release, **30** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.24.0` | ✅ latest |
-| Debian 14 | `1.24.0` | ✅ latest |
-| Debian 13 | `1.11.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.11.0` | ⚠️ outdated |
-| Arch | `1.24.0` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `1.24.0` | ✅ latest |
-| Void | `1.24.0` | ✅ latest |
-| Alpine edge | `1.24.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.23.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for numbat lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `numbat` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -107,4 +90,4 @@ Install metadata for numbat lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:25:16Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:55:23Z._
