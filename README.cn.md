@@ -38,7 +38,7 @@ x install numbat
 
 ## 流行度
 
-- **Star**: 2,864 · **Fork**: 129 · **开放 issue**: 433 · **贡献者**: 49
+- **Star**: 2,866 · **Fork**: 129 · **开放 issue**: 433 · **贡献者**: 49
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install numbat
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 6 | 0 | 1 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 7 | 0 | 2 | 0 |
-| 90d | 2026-09-09 | 0 | 0 | 29 | 0 | 3 | 4 |
-| last180d | 2026-06-11 | 1 | 6 | 32 | 6 | 3 | 14 |
-| 360d | 2025-12-13 | 8 | 55 | 39 | 24 | 13 | 176 |
-| last720d | 2024-12-18 | 10 | 98 | 44 | 55 | 22 | 329 |
+| 30d | 2026-11-09 | 0 | 0 | 6 | 0 | 1 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 7 | 0 | 2 | 0 |
+| 90d | 2026-09-10 | 0 | 0 | 29 | 0 | 3 | 4 |
+| last180d | 2026-06-12 | 1 | 6 | 32 | 6 | 3 | 14 |
+| 360d | 2025-12-14 | 8 | 55 | 39 | 24 | 13 | 176 |
+| last720d | 2024-12-19 | 10 | 98 | 44 | 55 | 22 | 329 |
 
 ## Release 资产
 
@@ -81,6 +81,23 @@ x install numbat
 | [numbat_1.24.0_armhf.deb](https://github.com/sharkdp/numbat/releases/download/v1.24.0/numbat_1.24.0_armhf.deb) | 2.2 MiB | `runtime/deb/armhf` |
 | [numbat_1.24.0_i686.deb](https://github.com/sharkdp/numbat/releases/download/v1.24.0/numbat_1.24.0_i686.deb) | 2.3 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/numbat) 上共有 **69** 个发行版报告此项目。**37** 个 ✅ 已是最新上游版本，**30** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.24.0` | ✅ latest |
+| Debian 14 | `1.24.0` | ✅ latest |
+| Debian 13 | `1.11.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.11.0` | ⚠️ outdated |
+| Arch | `1.24.0` | ✅ latest |
+| Homebrew | `1.24.0` | ✅ latest |
+| Nix unstable | `1.24.0` | ✅ latest |
+| Void | `1.24.0` | ✅ latest |
+| Alpine edge | `1.24.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.23.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 numbat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `numbat` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -90,4 +107,4 @@ numbat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T11:50:40Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T11:46:00Z._
