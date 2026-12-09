@@ -1,19 +1,26 @@
-- repo: homebrew
-  srcname: numbat
-  visiblename: numbat
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Statically typed programming language for scientific computations
-- repo: deepin_23
-  subrepo: main
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: rust-numbat
+  binnames:
+    - librust-numbat-dev
+  visiblename: rust-numbat
+  version: 1.24.0
+  origversion: 1.24.0-3
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - maytha8thedev@gmail.com
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: rust-numbat-cli
   binnames:
     - numbat
   visiblename: rust-numbat-cli
-  version: 1.11.0
-  origversion: 1.11.0-1
-  status: outdated
+  version: 1.24.0
+  origversion: 1.24.0-2
+  status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - maytha8thedev@gmail.com
@@ -45,41 +52,6 @@
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - maytha8thedev@gmail.com
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: rust-numbat
-  binnames:
-    - librust-numbat-dev
-  visiblename: rust-numbat
-  version: 1.24.0
-  origversion: 1.24.0-2
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - maytha8thedev@gmail.com
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: rust-numbat-cli
-  binnames:
-    - numbat
-  visiblename: rust-numbat-cli
-  version: 1.24.0
-  origversion: 1.24.0-2
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - maytha8thedev@gmail.com
-  categories:
-    - misc
-- repo: homebrew
-  srcname: numbat
-  visiblename: numbat
-  version: 1.24.0
-  origversion: null
-  status: newest
-  summary: Statically typed programming language for scientific computations
 - repo: alpine_edge
   subrepo: testing
   srcname: numbat
@@ -133,20 +105,6 @@
   licenses:
     - MIT
     - Apache-2.0
-- repo: deepin_23
-  subrepo: main
-  srcname: rust-numbat
-  binnames:
-    - librust-numbat-dev
-  visiblename: rust-numbat
-  version: 1.11.0
-  origversion: 1.11.0-1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - maytha8thedev@gmail.com
-  categories:
-    - misc
 - repo: aur
   srcname: numbat-git
   binname: numbat-git
@@ -259,7 +217,7 @@
     - librust-numbat-dev
   visiblename: rust-numbat
   version: 1.24.0
-  origversion: 1.24.0-1
+  origversion: 1.24.0-3
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -268,41 +226,41 @@
     - misc
 - repo: debian_unstable
   subrepo: sid/main
+  srcname: rust-numbat-cli
+  binnames:
+    - numbat
+  visiblename: rust-numbat-cli
+  version: 1.24.0
+  origversion: 1.24.0-2
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - maytha8thedev@gmail.com
+  categories:
+    - misc
+- repo: deepin_23
+  subrepo: main
   srcname: rust-numbat
   binnames:
     - librust-numbat-dev
   visiblename: rust-numbat
-  version: 1.24.0
-  origversion: 1.24.0-2
-  status: newest
+  version: 1.11.0
+  origversion: 1.11.0-1
+  status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - maytha8thedev@gmail.com
   categories:
     - misc
-- repo: debian_unstable
-  subrepo: sid/main
+- repo: deepin_23
+  subrepo: main
   srcname: rust-numbat-cli
   binnames:
     - numbat
   visiblename: rust-numbat-cli
-  version: 1.24.0
-  origversion: 1.24.0-1
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - maytha8thedev@gmail.com
-  categories:
-    - misc
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: rust-numbat-cli
-  binnames:
-    - numbat
-  visiblename: rust-numbat-cli
-  version: 1.24.0
-  origversion: 1.24.0-2
-  status: newest
+  version: 1.11.0
+  origversion: 1.11.0-1
+  status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - maytha8thedev@gmail.com
@@ -327,6 +285,20 @@
   version: 1.24.0
   origversion: null
   status: newest
+  summary: Statically typed programming language for scientific computations
+- repo: homebrew
+  srcname: numbat
+  visiblename: numbat
+  version: 1.24.0
+  origversion: null
+  status: newest
+  summary: Statically typed programming language for scientific computations
+- repo: homebrew
+  srcname: numbat
+  visiblename: numbat
+  version: HEAD
+  origversion: null
+  status: rolling
   summary: Statically typed programming language for scientific computations
 - repo: kali_rolling
   subrepo: main
@@ -893,7 +865,7 @@
     - librust-numbat-dev
   visiblename: rust-numbat
   version: 1.24.0
-  origversion: 1.24.0-2
+  origversion: 1.24.0-3
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
