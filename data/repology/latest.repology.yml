@@ -54,18 +54,34 @@
     - maytha8thedev@gmail.com
   categories:
     - misc
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: numbat
-  binname: numbat
-  visiblename: numbat
-  version: 1.24.0
-  origversion: 1.24.0-1
-  status: newest
-  summary: A statically typed programming language for scientific computations with first class support for physical dimensions and units
-  licenses:
-    - MIT
-    - Apache-2.0
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: rust-numbat-cli
+  binnames:
+    - numbat
+  visiblename: rust-numbat-cli
+  version: 1.11.0
+  origversion: 1.11.0-3
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - maytha8thedev@gmail.com
+  categories:
+    - math
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: rust-numbat
+  binnames:
+    - librust-numbat-dev
+  visiblename: rust-numbat
+  version: 1.11.0
+  origversion: 1.11.0-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - maytha8thedev@gmail.com
+  categories:
+    - misc
 - repo: alpine_edge
   subrepo: testing
   srcname: numbat
@@ -203,7 +219,7 @@
     - librust-numbat-dev
   visiblename: rust-numbat
   version: 1.24.0
-  origversion: 1.24.0-1
+  origversion: 1.24.0-3
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -217,7 +233,7 @@
     - numbat
   visiblename: rust-numbat-cli
   version: 1.24.0
-  origversion: 1.24.0-1
+  origversion: 1.24.0-2
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -240,12 +256,40 @@
     - misc
 - repo: debian_unstable
   subrepo: sid/main
+  srcname: rust-numbat
+  binnames:
+    - librust-numbat-dev
+  visiblename: rust-numbat
+  version: 1.24.0
+  origversion: 1.24.0-4
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - maytha8thedev@gmail.com
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
   srcname: rust-numbat-cli
   binnames:
     - numbat
   visiblename: rust-numbat-cli
   version: 1.24.0
   origversion: 1.24.0-2
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - maytha8thedev@gmail.com
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: rust-numbat-cli
+  binnames:
+    - numbat
+  visiblename: rust-numbat-cli
+  version: 1.24.0
+  origversion: 1.24.0-3
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -313,7 +357,7 @@
     - librust-numbat-dev
   visiblename: rust-numbat
   version: 1.24.0
-  origversion: 1.24.0-3
+  origversion: 1.24.0-4
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -327,7 +371,7 @@
     - numbat
   visiblename: rust-numbat-cli
   version: 1.24.0
-  origversion: 1.24.0-2
+  origversion: 1.24.0-3
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -389,7 +433,7 @@
     - numbat
   visiblename: rust-numbat-cli
   version: 1.24.0
-  origversion: 1.24.0-1
+  origversion: 1.24.0-2
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -424,6 +468,18 @@
     - MIT
     - Apache-2.0
 - repo: manjaro_testing
+  subrepo: extra
+  srcname: numbat
+  binname: numbat
+  visiblename: numbat
+  version: 1.24.0
+  origversion: 1.24.0-1
+  status: newest
+  summary: A statically typed programming language for scientific computations with first class support for physical dimensions and units
+  licenses:
+    - MIT
+    - Apache-2.0
+- repo: manjaro_unstable
   subrepo: extra
   srcname: numbat
   binname: numbat
@@ -557,20 +613,21 @@
     - Apache-2.0 OR MIT
   categories:
     - Productivity/Scientific/Physics
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: rust-numbat
+- repo: opensuse_science_tumbleweed
+  srcname: numbat
   binnames:
-    - librust-numbat-dev
-  visiblename: rust-numbat
-  version: 1.11.0
-  origversion: 1.11.0-2
+    - numbat
+    - numbat-debuginfo
+    - numbat-debugsource
+  visiblename: numbat
+  version: 1.23.0
+  origversion: 1.23.0-12.19
   status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - maytha8thedev@gmail.com
+  summary: Statically typed programming language for scientific computations
+  licenses:
+    - Apache-2.0 OR MIT
   categories:
-    - misc
+    - Productivity/Scientific/Physics
 - repo: parrot
   subrepo: parrot-updates/main
   srcname: rust-numbat-cli
@@ -627,20 +684,6 @@
     - maytha8thedev@gmail.com
   categories:
     - rust
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: rust-numbat-cli
-  binnames:
-    - numbat
-  visiblename: rust-numbat-cli
-  version: 1.11.0
-  origversion: 1.11.0-3
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - maytha8thedev@gmail.com
-  categories:
-    - math
 - repo: scoop
   subrepo: main
   binname: numbat
@@ -838,7 +881,7 @@
     - numbat
   visiblename: rust-numbat-cli
   version: 1.24.0
-  origversion: 1.24.0-2
+  origversion: 1.24.0-3
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -852,7 +895,7 @@
     - librust-numbat-dev
   visiblename: rust-numbat
   version: 1.24.0
-  origversion: 1.24.0-3
+  origversion: 1.24.0-4
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
